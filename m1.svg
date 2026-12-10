@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"  viewBox="0 0 810 1439.99">
+<defs>
+<g>
+<g id="m1-glyph-0-0">
+<path d="M 12.81 -20.16 L 11.18 -20.16 L 11.18 -1.65 C 10.24 -2.87 8.73 -4.46 7.24 -5.54 L 6.40 -4.10 C 8.51 -2.49 10.63 -0.09 12 2.03 C 13.36 -0.09 15.48 -2.49 17.59 -4.10 L 16.75 -5.54 C 15.26 -4.46 13.75 -2.87 12.81 -1.65 Z M 12.81 -20.16 "/>
+</g>
+</g>
+<clipPath id="m1-clip-0">
+<path clip-rule="nonzero" d="M 67.5 131.98 L 623.45 131.98 L 623.45 137.98 L 67.5 137.98 Z M 67.5 131.98 "/>
+</clipPath>
+<clipPath id="m1-clip-1">
+<path clip-rule="nonzero" d="M 0.5 0.98 L 556.45 0.98 L 556.45 6.98 L 0.5 6.98 Z M 0.5 0.98 "/>
+</clipPath>
+<clipPath id="m1-clip-2">
+<rect x="0" y="0" width="557" height="7"/>
+</clipPath>
+<g id="m1-source-23" clip-path="url(#m1-clip-2)">
+<g clip-path="url(#m1-clip-1)">
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 89.01%)" fill-opacity="1" d="M 0.5 0.98 L 556.46 0.98 L 556.46 6.98 L 0.5 6.98 Z M 0.5 0.98 "/>
+</g>
+</g>
+</defs>
+<rect x="-81" y="-143.99" width="972" height="1727.99" fill="rgb(100%, 100%, 100%)" fill-opacity="1"/>
+<rect x="-81" y="-143.99" width="972" height="1727.99" fill="rgb(100%, 100%, 89.01%)" fill-opacity="1"/>
+<rect x="-81" y="-143.99" width="972" height="1727.99" fill="rgb(42.34%, 50.97%, 58.81%)" fill-opacity="1"/>
+<g fill="rgb(100%, 100%, 89.01%)" fill-opacity="1">
+<use xlink:href="#m1-glyph-0-0" x="372.73" y="1236.59"/>
+</g>
+<g clip-path="url(#m1-clip-0)">
+<g class="sv-hbar" style="transform-origin:67.0px 131.0px"><use xlink:href="#m1-source-23" transform="matrix(1, 0, 0, 1, 67, 131)"/>
+</g></g>
+</svg>

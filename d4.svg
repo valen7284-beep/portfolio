@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"  viewBox="0 0 1440 809.99">
+<defs>
+<clipPath id="d4-clip-0">
+<path clip-rule="nonzero" d="M 0 104.05 L 607.26 104.05 L 607.26 344.23 L 0 344.23 Z M 0 104.05 "/>
+</clipPath>
+<clipPath id="d4-clip-1">
+<path clip-rule="nonzero" d="M 0 0.05 L 607.26 0.05 L 607.26 240.23 L 0 240.23 Z M 0 0.05 "/>
+</clipPath>
+<clipPath id="d4-clip-2">
+<rect x="0" y="0" width="608" height="241"/>
+</clipPath>
+<g id="d4-source-5" clip-path="url(#d4-clip-2)">
+<g clip-path="url(#d4-clip-1)">
+<path fill-rule="nonzero" fill="rgb(42.34%, 50.97%, 58.81%)" fill-opacity="1" d="M -44.07 240.23 L -44.07 0.05 L 607.04 0.05 L 607.04 240.23 Z M -44.07 240.23 "/>
+</g>
+</g>
+<clipPath id="d4-clip-3">
+<path clip-rule="nonzero" d="M 421.79 557.36 L 681.59 557.36 L 681.59 714.89 L 421.79 714.89 Z M 421.79 557.36 "/>
+</clipPath>
+<clipPath id="d4-clip-4">
+<path clip-rule="nonzero" d="M 0.79 0.36 L 260.59 0.36 L 260.59 157.89 L 0.79 157.89 Z M 0.79 0.36 "/>
+</clipPath>
+<clipPath id="d4-clip-5">
+<rect x="0" y="0" width="261" height="158"/>
+</clipPath>
+<g id="d4-source-8" clip-path="url(#d4-clip-5)">
+<g clip-path="url(#d4-clip-4)">
+<path fill-rule="nonzero" fill="rgb(42.34%, 50.97%, 58.81%)" fill-opacity="1" d="M 0.79 157.89 L 0.79 0.36 L 260.48 0.36 L 260.48 157.89 Z M 0.79 157.89 "/>
+</g>
+</g>
+<clipPath id="d4-clip-6">
+<path clip-rule="nonzero" d="M 138.48 612.51 L 398.28 612.51 L 398.28 714.90 L 138.48 714.90 Z M 138.48 612.51 "/>
+</clipPath>
+<clipPath id="d4-clip-7">
+<path clip-rule="nonzero" d="M 0.48 0.51 L 260.28 0.51 L 260.28 102.90 L 0.48 102.90 Z M 0.48 0.51 "/>
+</clipPath>
+<clipPath id="d4-clip-8">
+<rect x="0" y="0" width="261" height="103"/>
+</clipPath>
+<g id="d4-source-11" clip-path="url(#d4-clip-8)">
+<g clip-path="url(#d4-clip-7)">
+<path fill-rule="nonzero" fill="rgb(42.34%, 50.97%, 58.81%)" fill-opacity="1" d="M 0.48 102.90 L 0.48 0.51 L 260.44 0.51 L 260.44 102.90 Z M 0.48 102.90 "/>
+</g>
+</g>
+<clipPath id="d4-clip-9">
+<path clip-rule="nonzero" d="M 719.30 471.73 L 979.10 471.73 L 979.10 714.90 L 719.30 714.90 Z M 719.30 471.73 "/>
+</clipPath>
+<clipPath id="d4-clip-10">
+<path clip-rule="nonzero" d="M 0.30 0.73 L 260.10 0.73 L 260.10 243.90 L 0.30 243.90 Z M 0.30 0.73 "/>
+</clipPath>
+<clipPath id="d4-clip-11">
+<rect x="0" y="0" width="261" height="244"/>
+</clipPath>
+<g id="d4-source-14" clip-path="url(#d4-clip-11)">
+<g clip-path="url(#d4-clip-10)">
+<path fill-rule="nonzero" fill="rgb(42.34%, 50.97%, 58.81%)" fill-opacity="1" d="M 0.30 243.90 L 0.30 0.73 L 260.56 0.73 L 260.56 243.90 Z M 0.30 243.90 "/>
+</g>
+</g>
+<clipPath id="d4-clip-12">
+<path clip-rule="nonzero" d="M 1019.16 411.12 L 1278.97 411.12 L 1278.97 714.90 L 1019.16 714.90 Z M 1019.16 411.12 "/>
+</clipPath>
+<clipPath id="d4-clip-13">
+<path clip-rule="nonzero" d="M 0.16 0.12 L 259.97 0.12 L 259.97 303.90 L 0.16 303.90 Z M 0.16 0.12 "/>
+</clipPath>
+<clipPath id="d4-clip-14">
+<rect x="0" y="0" width="260" height="304"/>
+</clipPath>
+<g id="d4-source-17" clip-path="url(#d4-clip-14)">
+<g clip-path="url(#d4-clip-13)">
+<path fill-rule="nonzero" fill="rgb(42.34%, 50.97%, 58.81%)" fill-opacity="1" d="M 0.16 303.90 L 0.16 0.46 L 259.97 0.46 L 259.97 303.90 Z M 0.16 303.90 "/>
+</g>
+</g>
+</defs>
+<rect x="-144" y="-80.99" width="1728" height="971.99" fill="rgb(100%, 100%, 100%)" fill-opacity="1"/>
+<rect x="-144" y="-80.99" width="1728" height="971.99" fill="rgb(100%, 100%, 89.01%)" fill-opacity="1"/>
+<g clip-path="url(#d4-clip-0)">
+<use xlink:href="#d4-source-5" transform="matrix(1, 0, 0, 1, 0, 104)"/>
+</g>
+<g clip-path="url(#d4-clip-3)">
+<g class="sv-col" style="transform-origin:421.0px 715.0px;--k:1"><use xlink:href="#d4-source-8" transform="matrix(1, 0, 0, 1, 421, 557)"/>
+</g></g>
+<g clip-path="url(#d4-clip-6)">
+<g class="sv-col" style="transform-origin:138.0px 715.0px;--k:0"><use xlink:href="#d4-source-11" transform="matrix(1, 0, 0, 1, 138, 612)"/>
+</g></g>
+<g clip-path="url(#d4-clip-9)">
+<g class="sv-col" style="transform-origin:719.0px 715.0px;--k:2"><use xlink:href="#d4-source-14" transform="matrix(1, 0, 0, 1, 719, 471)"/>
+</g></g>
+<g clip-path="url(#d4-clip-12)">
+<g class="sv-col" style="transform-origin:1019.0px 715.0px;--k:4"><use xlink:href="#d4-source-17" transform="matrix(1, 0, 0, 1, 1019, 411)"/>
+</g></g>
+</svg>

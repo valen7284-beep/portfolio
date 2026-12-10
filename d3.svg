@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"  viewBox="0 0 1440 809.99">
+<defs>
+<g>
+<g id="d3-glyph-0-0">
+<path d="M 9.39 -14.31 L 7.65 -14.31 L 7.65 -2.26 C 7.12 -3 6.18 -3.90 5.31 -4.53 L 4.46 -3 C 5.96 -1.82 7.51 -0.08 8.51 1.44 C 9.52 -0.08 11.07 -1.82 12.57 -3 L 11.72 -4.53 C 10.85 -3.90 9.91 -3 9.39 -2.26 Z M 9.39 -14.31 "/>
+</g>
+</g>
+<clipPath id="d3-clip-0">
+<path clip-rule="nonzero" d="M 139.92 308.74 L 398.36 308.74 L 398.36 314.42 L 139.92 314.42 Z M 139.92 308.74 "/>
+</clipPath>
+<clipPath id="d3-clip-1">
+<path clip-rule="nonzero" d="M 0.92 0.74 L 259.36 0.74 L 259.36 6.42 L 0.92 6.42 Z M 0.92 0.74 "/>
+</clipPath>
+<clipPath id="d3-clip-2">
+<rect x="0" y="0" width="260" height="7"/>
+</clipPath>
+<g id="d3-source-5" clip-path="url(#d3-clip-2)">
+<g clip-path="url(#d3-clip-1)">
+<path fill-rule="nonzero" fill="rgb(42.34%, 50.97%, 58.81%)" fill-opacity="1" d="M 0.92 0.74 L 259.36 0.74 L 259.36 6.42 L 0.92 6.42 Z M 0.92 0.74 "/>
+</g>
+</g>
+<clipPath id="d3-clip-3">
+<path clip-rule="nonzero" d="M 440.25 308.74 L 698.69 308.74 L 698.69 314.42 L 440.25 314.42 Z M 440.25 308.74 "/>
+</clipPath>
+<clipPath id="d3-clip-4">
+<path clip-rule="nonzero" d="M 0.25 0.74 L 258.69 0.74 L 258.69 6.42 L 0.25 6.42 Z M 0.25 0.74 "/>
+</clipPath>
+<clipPath id="d3-clip-5">
+<rect x="0" y="0" width="259" height="7"/>
+</clipPath>
+<g id="d3-source-8" clip-path="url(#d3-clip-5)">
+<g clip-path="url(#d3-clip-4)">
+<path fill-rule="nonzero" fill="rgb(42.34%, 50.97%, 58.81%)" fill-opacity="1" d="M 0.25 0.74 L 258.69 0.74 L 258.69 6.42 L 0.25 6.42 Z M 0.25 0.74 "/>
+</g>
+</g>
+<clipPath id="d3-clip-6">
+<path clip-rule="nonzero" d="M 741.30 308.74 L 999.74 308.74 L 999.74 314.42 L 741.30 314.42 Z M 741.30 308.74 "/>
+</clipPath>
+<clipPath id="d3-clip-7">
+<path clip-rule="nonzero" d="M 0.30 0.74 L 258.74 0.74 L 258.74 6.42 L 0.30 6.42 Z M 0.30 0.74 "/>
+</clipPath>
+<clipPath id="d3-clip-8">
+<rect x="0" y="0" width="259" height="7"/>
+</clipPath>
+<g id="d3-source-11" clip-path="url(#d3-clip-8)">
+<g clip-path="url(#d3-clip-7)">
+<path fill-rule="nonzero" fill="rgb(42.34%, 50.97%, 58.81%)" fill-opacity="1" d="M 0.30 0.74 L 258.74 0.74 L 258.74 6.42 L 0.30 6.42 Z M 0.30 0.74 "/>
+</g>
+</g>
+<clipPath id="d3-clip-9">
+<path clip-rule="nonzero" d="M 1041.63 308.74 L 1300.07 308.74 L 1300.07 314.42 L 1041.63 314.42 Z M 1041.63 308.74 "/>
+</clipPath>
+<clipPath id="d3-clip-10">
+<path clip-rule="nonzero" d="M 0.63 0.74 L 259.07 0.74 L 259.07 6.42 L 0.63 6.42 Z M 0.63 0.74 "/>
+</clipPath>
+<clipPath id="d3-clip-11">
+<rect x="0" y="0" width="260" height="7"/>
+</clipPath>
+<g id="d3-source-14" clip-path="url(#d3-clip-11)">
+<g clip-path="url(#d3-clip-10)">
+<path fill-rule="nonzero" fill="rgb(42.34%, 50.97%, 58.81%)" fill-opacity="1" d="M 0.63 0.74 L 259.07 0.74 L 259.07 6.42 L 0.63 6.42 Z M 0.63 0.74 "/>
+</g>
+</g>
+<clipPath id="d3-clip-12">
+<path clip-rule="nonzero" d="M 140 181 L 502.92 181 L 502.92 210 L 140 210 Z M 140 181 "/>
+</clipPath>
+<clipPath id="d3-clip-13">
+<rect x="0" y="0" width="226" height="25"/>
+</clipPath>
+<g id="d3-source-33" clip-path="url(#d3-clip-13)">
+<g fill="rgb(42.34%, 50.97%, 58.81%)" fill-opacity="1">
+<use xlink:href="#d3-glyph-0-0" x="208.06" y="17.70"/>
+</g>
+</g>
+<clipPath id="d3-clip-14">
+<rect x="0" y="0" width="216" height="24"/>
+</clipPath>
+<g id="d3-source-36" clip-path="url(#d3-clip-14)">
+<g fill="rgb(42.34%, 50.97%, 58.81%)" fill-opacity="1">
+<use xlink:href="#d3-glyph-0-0" x="197.82" y="17.21"/>
+</g>
+</g>
+<clipPath id="d3-clip-15">
+<rect x="0" y="0" width="264" height="25"/>
+</clipPath>
+<g id="d3-source-44" clip-path="url(#d3-clip-15)">
+<g fill="rgb(42.34%, 50.97%, 58.81%)" fill-opacity="1">
+<use xlink:href="#d3-glyph-0-0" x="246.21" y="17.70"/>
+</g>
+</g>
+<clipPath id="d3-clip-16">
+<rect x="0" y="0" width="256" height="24"/>
+</clipPath>
+<g id="d3-source-47" clip-path="url(#d3-clip-16)">
+<g fill="rgb(42.34%, 50.97%, 58.81%)" fill-opacity="1">
+<use xlink:href="#d3-glyph-0-0" x="238.05" y="17.21"/>
+</g>
+</g>
+</defs>
+<rect x="-144" y="-80.99" width="1728" height="971.99" fill="rgb(100%, 100%, 100%)" fill-opacity="1"/>
+<rect x="-144" y="-80.99" width="1728" height="971.99" fill="rgb(100%, 100%, 89.01%)" fill-opacity="1"/>
+<g clip-path="url(#d3-clip-0)">
+<g class="sv-hbar" style="transform-origin:139.0px 308.0px"><use xlink:href="#d3-source-5" transform="matrix(1, 0, 0, 1, 139, 308)"/>
+</g></g>
+<g clip-path="url(#d3-clip-3)">
+<g class="sv-hbar" style="transform-origin:440.0px 308.0px"><use xlink:href="#d3-source-8" transform="matrix(1, 0, 0, 1, 440, 308)"/>
+</g></g>
+<g clip-path="url(#d3-clip-6)">
+<g class="sv-hbar" style="transform-origin:741.0px 308.0px"><use xlink:href="#d3-source-11" transform="matrix(1, 0, 0, 1, 741, 308)"/>
+</g></g>
+<g clip-path="url(#d3-clip-9)">
+<g class="sv-hbar" style="transform-origin:1041.0px 308.0px"><use xlink:href="#d3-source-14" transform="matrix(1, 0, 0, 1, 1041, 308)"/>
+</g></g>
+<g clip-path="url(#d3-clip-12)">
+<path fill-rule="nonzero" fill="rgb(42.34%, 50.97%, 58.81%)" fill-opacity="1" d="M 500 195.53 C 494.57 195.17 489.10 195.09 483.69 194.80 C 478.26 194.51 472.79 194.25 467.36 194.02 C 456.48 193.58 445.58 193.26 434.69 193.05 C 413.14 192.66 391.59 192.70 370.04 193.18 C 326.91 194.12 283.82 196.55 240.79 199.76 C 230.93 200.50 221.07 201.28 211.22 202.10 C 232.75 198.80 254.35 196.08 276.03 193.96 C 311.83 190.48 347.73 188.62 383.74 188.38 C 404.05 188.25 424.36 188.64 444.66 189.54 C 446.68 189.63 447.07 186.17 445.02 185.96 L 444.54 185.90 L 444.51 185.90 C 405.46 182.03 366.18 181.03 326.95 181.91 C 287.39 182.78 247.90 185.54 208.47 188.94 C 186.28 190.85 164.11 193.02 141.94 195.25 C 139.94 195.46 140.02 198.58 142.05 198.40 C 181.23 194.86 220.41 191.10 259.67 188.54 C 291.94 186.45 324.29 185.11 356.63 185.21 C 349.63 185.41 342.64 185.68 335.64 186.01 C 299.49 187.70 263.46 191.04 227.56 196.03 C 207.39 198.82 187.30 202.12 167.29 205.95 C 165.23 206.34 165.84 209.76 167.91 209.58 C 211.14 205.73 254.38 202.27 297.72 199.93 C 340.78 197.62 383.91 196.37 427.03 196.96 C 439.10 197.12 451.17 197.44 463.24 197.90 C 469.40 198.14 475.55 198.41 481.70 198.73 C 487.87 199.07 494 199.68 500.16 200.09 C 503.07 200.27 502.89 195.72 500 195.53 Z M 500 195.53 "/>
+</g>
+<use xlink:href="#d3-source-33" transform="matrix(1, 0, 0, 1, 1041, 666)"/>
+<use xlink:href="#d3-source-36" transform="matrix(1, 0, 0, 1, 440, 664)"/>
+<use xlink:href="#d3-source-44" transform="matrix(1, 0, 0, 1, 742, 666)"/>
+<use xlink:href="#d3-source-47" transform="matrix(1, 0, 0, 1, 139, 664)"/>
+</svg>
